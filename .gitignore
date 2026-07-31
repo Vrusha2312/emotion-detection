@@ -1,0 +1,6 @@
+data/
+cache_features/
+*.npy
+__pycache__/
+*.pyc
+.DS_Store
